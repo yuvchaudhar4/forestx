@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: forestwatch-postgis
+    environment:
+      POSTGRES_DB: forestwatch_db
+      POSTGRES_USER: forestwatch
+      POSTGRES_PASSWORD: forestwatch123
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: forestwatch-backend
+    environment:
+      - DATABASE_URL=postgresql://forestwatch:forestwatch123@db:5432/forestwatch_db
+      - HOST=0.0.0.0
+      - PORT=8000
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+    volumes:
+      - ./AI/trained_models:/app/AI/trained_models
+      - ./reports/generated:/app/reports/generated
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: forestwatch-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  pgdata:

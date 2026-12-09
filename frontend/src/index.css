@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #07110D;
+    color: #F1F5F2;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  /* Custom high-tech scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0B1712;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1B2E24;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3DA66B;
+  }
+}
+
+/* Glassmorphism and specialized environmental panels */
+.glass-panel {
+  background: rgba(16, 31, 24, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(139, 219, 165, 0.12);
+}
+
+.glass-panel-elevated {
+  background: rgba(16, 31, 24, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(139, 219, 165, 0.2);
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.7), 0 0 1px 1px rgba(139, 219, 165, 0.15);
+}
+
+.glass-panel-alert {
+  background: rgba(30, 15, 18, 0.82);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 100, 100, 0.25);
+  box-shadow: 0 0 20px -5px rgba(255, 100, 100, 0.2);
+}
+
+/* Radar & Scanning grid styling */
+.scanline-grid {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(139, 219, 165, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 219, 165, 0.05) 1px, transparent 1px);
+}
+
+.subtle-dots {
+  background-image: radial-gradient(rgba(139, 219, 165, 0.12) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Leaflet dark theme tweaks */
+.leaflet-container {
+  background-color: #07110D !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.leaflet-bar a {
+  background-color: #101F18 !important;
+  border-color: #1B2E24 !important;
+  color: #8BDBA5 !important;
+}
+.leaflet-bar a:hover {
+  background-color: #162820 !important;
+  color: #C7F36B !important;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #101F18 !important;
+  color: #F1F5F2 !important;
+  border: 1px solid #264234 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.8) !important;
+}
+
+.leaflet-popup-tip {
+  background: #101F18 !important;
+}

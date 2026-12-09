@@ -1,0 +1,108 @@
+{
+  "model_version": "unet-s2-v2.4",
+  "best_val_iou": 0.9756,
+  "epochs": 10,
+  "training_time_seconds": 347.57,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3549,
+      "val_loss": 0.5433,
+      "val_iou": 0.9551,
+      "val_dice": 0.977,
+      "precision": 0.9734,
+      "recall": 0.9807,
+      "lr": 0.001
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2394,
+      "val_loss": 0.3702,
+      "val_iou": 0.9185,
+      "val_dice": 0.9575,
+      "precision": 0.9192,
+      "recall": 0.9991,
+      "lr": 0.0009757729755661011
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.2138,
+      "val_loss": 0.3113,
+      "val_iou": 0.9189,
+      "val_dice": 0.9577,
+      "precision": 0.9196,
+      "recall": 0.9992,
+      "lr": 0.000905463412215599
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.1926,
+      "val_loss": 0.2516,
+      "val_iou": 0.9629,
+      "val_dice": 0.9811,
+      "precision": 0.9743,
+      "recall": 0.9881,
+      "lr": 0.0007959536998847742
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1761,
+      "val_loss": 0.2205,
+      "val_iou": 0.9673,
+      "val_dice": 0.9834,
+      "precision": 0.9786,
+      "recall": 0.9882,
+      "lr": 0.000657963412215599
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1632,
+      "val_loss": 0.1785,
+      "val_iou": 0.9707,
+      "val_dice": 0.9851,
+      "precision": 0.9825,
+      "recall": 0.9877,
+      "lr": 0.000505
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.155,
+      "val_loss": 0.1699,
+      "val_iou": 0.9726,
+      "val_dice": 0.9861,
+      "precision": 0.9864,
+      "recall": 0.9858,
+      "lr": 0.0003520365877844011
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.1493,
+      "val_loss": 0.162,
+      "val_iou": 0.9741,
+      "val_dice": 0.9869,
+      "precision": 0.9874,
+      "recall": 0.9864,
+      "lr": 0.00021404630011522585
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.1465,
+      "val_loss": 0.1534,
+      "val_iou": 0.9748,
+      "val_dice": 0.9872,
+      "precision": 0.9885,
+      "recall": 0.986,
+      "lr": 0.00010453658778440107
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.1454,
+      "val_loss": 0.1483,
+      "val_iou": 0.9756,
+      "val_dice": 0.9877,
+      "precision": 0.9884,
+      "recall": 0.9869,
+      "lr": 3.4227024433899005e-05
+    }
+  ]
+}
